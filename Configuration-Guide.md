@@ -11,7 +11,7 @@
 - **max_workers**: Sets the number of concurrent workers (default `4`). The more you have, the more tasks the program can perform simultaneously. WARNING: a number that is too high may overload your system. Ideally, count 1 per processor core. For high-end setups, you can increase it a bit, but I have limited it to 3 times the number of cores at most.
 
 ## 4. <span style="font-weight: bold;">[Backup_Mods]</span>
-- **backup_folder**: The folder where mods will be backed up (default `backup_mods`).
+- **backup_folder**: The folder where mods will be backed up before being updated (default `backup_mods`).
 - **max_backups**: Maximum number of backups to keep (default `3`).
 
 ## 5. <span style="font-weight: bold;">[ModsPath]</span>
