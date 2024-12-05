@@ -1,5 +1,5 @@
 ## 1. <span style="font-weight: bold;">[ModsUpdater]</span>
-- **version**: Defines the current version of the ModsUpdater (e.g., `2.0.0-dev1`).
+- **version**: Defines the current version of the ModsUpdater (e.g., `2.0.0-dev1`). **DON'T CHANGE IT**
 
 ## 2. <span style="font-weight: bold;">[Logging]</span>
 - **log_level**: Specifies the log level for the application (e.g., `DEBUG`,`INFO`, `WARNING`, `ERROR`,`CRITICAL`).
