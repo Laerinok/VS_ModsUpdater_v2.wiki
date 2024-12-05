@@ -21,7 +21,7 @@
 - **language**: Sets the language for the application (default `en_US`). See available languages in `lang` folder.
 
 ## 7. <span style="font-weight: bold;">[Game_Version]</span>
-- **version**: Defines the version of the game the mods are intended for (e.g., `1.20.0-pre`).
+- **version**: Defines the version of the game the mods are intended for (e.g., `1.20.0-pre`). Leave blank for the latest game version.
 
 ## 8. <span style="font-weight: bold;">[Mod_Exclusion]</span>
 - **mods**: List of mods to exclude from the update. Full file name (with extension) separated by commas. (e.g : mods: mod1.zip, mod2.zip, mod3.zip)
