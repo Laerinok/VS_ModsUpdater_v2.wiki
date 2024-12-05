@@ -1,4 +1,4 @@
-<h1 align="center"> Welcome to the Vintage Story ModsUpdater v2 wiki</h1>
+<h1 align="center"> Welcome to the ModsUpdater v2 wiki for Vintage Story</h1>
 <h2 align="center">Easily update your favorite mods</h2>
 
 ### **Description :**
