@@ -18,7 +18,7 @@
 - **path**: The path to the mods directory. Use the full path to where mods are located.
 
 ## 6. <span style="font-weight: bold;">[Language]</span>
-- **language**: Sets the language for the application (default `en_US`).
+- **language**: Sets the language for the application (default `en_US`). See available languages in 'lang' folder.
 
 ## 7. <span style="font-weight: bold;">[Game_Version]</span>
 - **version**: Defines the version of the game the mods are intended for (e.g., `1.20.0-pre`).
