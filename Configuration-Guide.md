@@ -2,7 +2,7 @@
 - **version**: Defines the current version of the ModsUpdater (e.g., `2.0.0-dev1`). **DON'T CHANGE IT**
 
 ## 2. <span style="font-weight: bold;">[Logging]</span>
-- **log_level**: Specifies the log level for the application (e.g., `DEBUG`,`INFO`, `WARNING`, `ERROR`,`CRITICAL`).
+- **log_level**: Specifies the log level for the application (e.g., `DEBUG`,`INFO`, `WARNING`, `ERROR`,`CRITICAL`). You can adjust the log level information if needed. Default is set to `INFO`.
 
 ## 3. <span style="font-weight: bold;">[Options]</span>
 - **force_update**: If set to `true`, forces the download of the latest version for all mods, even if they are already up to date.
