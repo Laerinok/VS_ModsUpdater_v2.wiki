@@ -5,7 +5,7 @@
 - **log_level**: Specifies the log level for the application (e.g., `DEBUG`,`INFO`, `WARNING`, `ERROR`,`CRITICAL`).
 
 ## 3. <span style="font-weight: bold;">[Options]</span>
-- **force_update**: If set to `true`, forces the download of the latest for all mods, even if they are already up to date.
+- **force_update**: If set to `true`, forces the download of the latest version for all mods, even if they are already up to date.
 - **disable_mod_dev**: If `true`, disables updates for development or prerelease mods.
 - **auto_update**: If `true`, automatically updates mods.
 - **max_workers**: Sets the number of concurrent workers (default `4`). The more you have, the more tasks the program can perform simultaneously. WARNING: a number that is too high may overload your system. Ideally, count 1 per processor core. For high-end setups, you can increase it a bit, but I have limited it to 3 times the number of cores at most.
