@@ -72,3 +72,37 @@ After you provide these initial settings, the application will save them to the 
 **Modifying the Configuration Later:**
 
 After the initial setup, you can always change these and other settings by directly editing the `config.ini` file with a text editor. The structure and options available in this file will be detailed in the "[Configuration](#configuration)" section of this wiki.
+
+### 1.4 Configuration Migration
+
+As Vintage Story ModsUpdater evolves, the structure and options within the `config.ini` file may be updated to support new features or improvements. To ensure a smooth experience when you update the application, a system for automatic configuration migration is in place.
+
+**How it Works:**
+
+When you run a newer version of Vintage Story Mods Updater for the first time, it will check if your existing `config.ini` file is compatible with the current version's expected format. If it detects an older format, the application will automatically attempt to migrate your settings to the new structure.
+
+**Key Aspects of the Migration Process:**
+
+* **Automatic Attempt:** The migration process is designed to happen automatically in most cases. The application will read your existing settings and try to apply them to the new configuration layout.
+* **Preserving Your Settings:** The primary goal of the migration is to retain your previously configured settings as accurately as possible. However, significant changes between versions might occasionally require manual review or adjustment.
+* **Handling New Options:** If a new version introduces new configuration options, these will typically be added to your `config.ini` file with their default values. You might want to review these new options and customize them according to your preferences.
+* **Backup of Your Old Configuration:** As a safety measure, before attempting any migration, the application will create a backup of your original `config.ini` file. This backup is usually named `config.old` and can be found in the same directory as the application executable or script. This ensures that you can revert to your previous settings if any issues arise.
+
+**What to Do After Updating the Application:**
+
+While the automatic migration is generally reliable, it's still a good idea to:
+
+1.  **Run the Application:** Launch the updated Vintage Story Mods Updater. Observe if it starts without any configuration-related errors.
+2.  **Check `config.ini`:** Open your `config.ini` file with a text editor. Look for any new sections or options that might have been added. Verify that your existing settings (like the mods path, backup settings, etc.) are still as you expect them to be.
+3.  **Consult Release Notes:** The release notes for each new version often highlight any changes made to the `config.ini` file and may provide specific instructions regarding migration or new options.
+
+**Troubleshooting Migration Issues:**
+
+If you encounter any problems after an update, such as the application not starting, settings appearing incorrect, or unexpected behavior:
+
+1.  **Check the Logs:** The application's log files (depending on your logging level configuration) might contain information about the migration process and any errors encountered.
+2.  **Inspect `config.old`:** Open the `config.old` file to see your configuration before the update. You can manually compare it to the new `config.ini` and transfer settings if needed.
+3.  **Refer to Documentation:** The wiki (this document!) should contain the most up-to-date information about the `config.ini` file structure and options for the current version.
+4.  **Seek Support:** If you are still experiencing issues, don't hesitate to ask for help from the community or the developer.
+
+By understanding how the configuration migration system works, you can approach application updates with more confidence and be prepared to handle any potential adjustments needed to your `config.ini` file.
