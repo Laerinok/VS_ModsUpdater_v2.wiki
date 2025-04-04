@@ -11,8 +11,8 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 
 **Wiki Table of Contents:**
 
-* [Installation](https://github.com/Laerinok/VS_ModsUpdater_v2/wiki#1-installation)
-* [Configuration](https://github.com/Laerinok/VS_ModsUpdater_v2/wiki/Configuration-Guide)
+* [Installation](#1-installation)
+* [Configuration](#Configuration)
 * [Usage](#usage)
 * [Command Line Arguments](#command-line-arguments)
 * [Troubleshooting](#troubleshooting)
