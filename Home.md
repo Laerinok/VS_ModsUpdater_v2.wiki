@@ -6,7 +6,7 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 
 **Download and Info:**
 
-* **Latest Version: v2.0.1** [[Link to the latest release page here](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/tag/v2.0.1)]
+* **Latest Version: v2.0.1** [Link to the latest release page here](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/tag/v2.0.1)
 
 
 **Wiki Table of Contents:**
