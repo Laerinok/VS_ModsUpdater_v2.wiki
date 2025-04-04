@@ -19,4 +19,4 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 * [6.License](#license)
 
 
-**Last Updated:** 2023-08-15
+**Last Updated:** 2025-04-04
