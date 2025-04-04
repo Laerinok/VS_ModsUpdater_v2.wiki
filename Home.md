@@ -14,9 +14,8 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 * [1. Installation](1.-Installation)
 * [2. Configuration](2.-Detailed-Configuration-(config.ini))
 * [3. Usage](3.-Usage)
-* [4. Command Line Arguments](#command-line-arguments)
-* [5. Troubleshooting](#troubleshooting)
-* [6. License](#license)
+* [4. Troubleshooting](#4.-Troubleshooting-and-FAQ)
+* [5. License](#license)
 
 
 **Last Updated:** 2025-04-04
