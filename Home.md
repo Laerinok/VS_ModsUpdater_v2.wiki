@@ -1,4 +1,3 @@
-_**‐ WORK IN PROGRESS... ‐**_
 
 Welcome to the **Vintage Story ModsUpdater** wiki!
 
