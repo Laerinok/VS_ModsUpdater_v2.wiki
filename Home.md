@@ -15,7 +15,7 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 * [2. Configuration](2.-Detailed-Configuration-(config.ini))
 * [3. Usage](3.-Usage)
 * [4. Troubleshooting](#4.-Troubleshooting-and-FAQ)
-* [5. License](#license)
+* [5. License](https://github.com/Laerinok/VS_ModsUpdater_v2/blob/Dev/LICENSE.md)
 
 
 **Last Updated:** 2025-04-04
