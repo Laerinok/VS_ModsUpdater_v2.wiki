@@ -44,7 +44,7 @@ This section will guide you on how to install and set up Vintage Story ModsUpdat
 
 ### 1.3 Initial Configuration:
 
-When you run Vintage Story Mods Updater for the first time, the application needs to know a few basic things to work correctly. This initial configuration is set up in one of two ways:
+When you run Vintage Story ModsUpdater for the first time, the application needs to know a few basic things to work correctly. This initial configuration is set up in one of two ways:
 
 1.  **Default Values:** The application has built-in default settings for most options. These defaults are defined within the program. For example:
     ```
