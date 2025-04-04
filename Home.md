@@ -44,21 +44,31 @@ This section will guide you on how to install and set up Vintage Story ModsUpdat
 
 ### 1.3 Initial Configuration:
 
-The configuration of Vintage Story ModsUpdater is primarily managed through the `config.ini` file, which will be created in the **same directory** as the executable or the main script upon the first run.
+When you run Vintage Story Mods Updater for the first time, the application needs to know a few basic things to work correctly. This initial configuration is set up in one of two ways:
 
-1.  **Location of `config.ini`:**
-    * When using the **Windows `.exe`** or the **Linux `.AppImage`**, the `config.ini` file will be created in the **same directory** where you placed the executable when you run the application for the first time.
-    * If you are running the script directly with Python, the `config.ini` file will be created in the **same directory** as the main Python script.
+1.  **Default Values:** The application has built-in default settings for most options. These defaults are defined within the program. For example:
+    ```
+    DEFAULT_CONFIG = {
+        "ModsUpdater": {"version": __version__},
+        "Logging": {"log_level": "DEBUG"},
+        "Options": {"exclude_prerelease_mods": "false", "auto_update": "true", "max_workers": str(4), "timeout": str(10)},
+        "Backup_Mods": {"backup_folder": "backup_mods", "max_backups": str(3), "modlist_folder": "modlist"},
+        "ModsPath": {"path": MODS_PATHS[SYSTEM]},
+        "Language": {"language": DEFAULT_LANGUAGE},
+        "Game_Version": {"user_game_version": str("")},
+        "Mod_Exclusion": {'mods': ""}
+    }
+    ```
+    These default values will be used for the `config.ini` file if it doesn't exist.
 
-2.  **Changing the File Paths:** Once the `config.ini` file has been created, open it with any text editor. You'll want to pay attention to these sections:
+2.  **First-Time User Prompts:** During the very first run of the application, if a `config.ini` file is not found, the ModsUpdater will guide you through some essential settings by asking you questions directly in the terminal or command prompt. These prompts include:
+    * **Language Choice:** You will be asked to select the language you want to use for the application interface.
+    * **Mods Directory:** You will be prompted to enter the full path to your Vintage Story mods folder.
+    * **Target Game Version:** You will be asked about the maximum Vintage Story game version you want to consider for mod updates.
+    * **Automatic Updates:** You will be asked if you want the application to automatically download mod updates after checking.
 
-    * **`[ModsPath]`:**
-        * Find the line that says `path:` and change the value after it to the **full address** of the folder where your Vintage Story mods are installed on your computer.
-            * **Example for Windows:** `path: C:\Users\<YourUsername>\AppData\Roaming\VintagestoryData\Mods`
-            * **Example for Linux:** `path: ~/.config/vintagestorydata/mods`
-    * **`[Backup_Mods]`:**
-        * You can change the `backup_folder` value to name the folder where your mod backups will be kept (by default, it's made in the same folder as the app). **You can also put a complete path here if you want to save your backups somewhere else entirely.**
-    * **`[ModList]`:** *(Note: Based on your README, this section is called `[Backup_Mods]` and contains `modlist_folder`)*
-        * Change the `modlist_folder` value to name the folder where the list of your mods (in PDF and JSON format) will be saved (it's in the app's folder by default). **You can also put a complete path here if you want to save the list in a different spot.**
+After you provide these initial settings, the application will save them to the `config.ini` file in the same directory as the executable or script. Subsequent runs of the application will then load the configuration from this file.
 
-    Make sure to save the `config.ini` file after you've made your changes.
+**Modifying the Configuration Later:**
+
+After the initial setup, you can always change these and other settings by directly editing the `config.ini` file with a text editor. The structure and options available in this file will be detailed in the "[Configuration](#configuration)" section of this wiki.
