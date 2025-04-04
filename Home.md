@@ -92,7 +92,7 @@ When you run a newer version of Vintage Story Mods Updater for the first time, i
 
 While the automatic migration is generally reliable, it's still a good idea to:
 
-1.  **Run the Application:** Launch the updated Vintage Story Mods Updater. Observe if it starts without any configuration-related errors.
+1.  **Run the Application:** Launch the updated Vintage Story ModsUpdater. Observe if it starts without any configuration-related errors.
 2.  **Check `config.ini`:** Open your `config.ini` file with a text editor. Look for any new sections or options that might have been added. Verify that your existing settings (like the mods path, backup settings, etc.) are still as you expect them to be.
 3.  **Consult Release Notes:** The release notes for each new version often highlight any changes made to the `config.ini` file and may provide specific instructions regarding migration or new options.
 
