@@ -11,7 +11,7 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 
 **Wiki Table of Contents:**
 
-* [Installation](#installation)
+* [Installation](wiki#1-installation)
 * [Configuration](#Configuration-Guide)
 * [Usage](#usage)
 * [Command Line Arguments](#command-line-arguments)
