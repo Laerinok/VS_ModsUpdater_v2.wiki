@@ -17,4 +17,9 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 * [5. License](https://github.com/Laerinok/VS_ModsUpdater_v2/blob/Dev/LICENSE.md)
 
 
-**Last Updated:** 2025-04-06
+
+**Supported Languages :**
+🇩🇪, 🇺🇸, 🇪🇸, 🇫🇷, 🇮🇹, 🇯🇵, 🇧🇷, 🇵🇹, 🇷🇺, 🇺🇦
+
+
+(**Last Updated:** 2025-04-06)
