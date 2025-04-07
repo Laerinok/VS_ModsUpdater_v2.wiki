@@ -22,4 +22,4 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 🇩🇪, 🇺🇸, 🇪🇸, 🇫🇷, 🇮🇹, 🇯🇵, 🇧🇷, 🇵🇹, 🇷🇺, 🇺🇦
 
 
-(**Last Updated:** 2025-04-06)
+(**Last Updated:** 2025-04-07)
