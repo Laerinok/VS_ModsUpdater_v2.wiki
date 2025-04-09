@@ -19,7 +19,19 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 
 
 **Supported Languages :**  
-de, en, es, fr, it, ja, ko, pt, pt, ru, uk, zh
+
+    Deutsch
+    English
+    Español
+    Français
+    Italiano
+    日本語
+    한국어 (From gitHub. Thanks purple8cloud)
+    Português (Brasil)
+    Português (Portugal)
+    Русский
+    Yкраїнська
+    简体中文
 
 
 (**Last Updated:** 2025-04-09)
