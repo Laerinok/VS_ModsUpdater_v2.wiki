@@ -5,8 +5,8 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 
 **Download and Info:**
 
-*  [**Latest Version for Windows: v2.2.2**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/tag/v2.2.2)  
-*  [**Latest Version for Linux: v2.2.2**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/tag/v2.2.2)  
+*  [**Latest Version for Windows**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/latest)  
+*  [**Latest Version for Linux**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/latest)  
 
 
 **Wiki Table of Contents:**
@@ -14,8 +14,9 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 * [1. Installation](1.-Installation)
 * [2. Configuration](2.-Detailed-Configuration-(config.ini))
 * [3. Usage](3.-Usage)
-* [4. Troubleshooting](4.-Troubleshooting-and-FAQ)
-* [5. License](https://github.com/Laerinok/VS_ModsUpdater_v2/blob/Dev/LICENSE.md)
+* [4. How Mods Are Handled](4.-How-the-updater-handles-mods)
+* [5. Troubleshooting](5.-Troubleshooting-and-FAQ)
+* [6. License](https://github.com/Laerinok/VS_ModsUpdater_v2/blob/Dev/LICENSE.md)
 
 
 
@@ -28,6 +29,7 @@ This tool is designed to make managing your mods for the game Vintage Story a br
     Italiano
     日本語
     한국어 (From gitHub. Thanks purple8cloud)
+    Polski (From gitHub. Thanks MaLiN2223)
     Português (Brasil)
     Português (Portugal)
     Русский
@@ -35,4 +37,4 @@ This tool is designed to make managing your mods for the game Vintage Story a br
     简体中文
 
 
-(**Last Updated:** 2025-08-25)
+(**Last Updated:** 2025-10-13)
