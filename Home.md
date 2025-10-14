@@ -1,4 +1,3 @@
-
 Welcome to the **Vintage Story ModsUpdater** wiki!
 
 This tool is designed to make managing your mods for the game Vintage Story a breeze. It helps you easily check for updates, download them (either automatically or when you choose), and keep a tidy list of all the mods you've got installed. By taking care of these tasks for you, ModsUpdater saves you time and makes sure your game stays fresh with your favorite mods.
@@ -7,6 +6,9 @@ This tool is designed to make managing your mods for the game Vintage Story a br
 
 *  [**Latest Version for Windows**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/latest)  
 *  [**Latest Version for Linux**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/latest)  
+*  [**Latest Version for macOS**](https://github.com/Laerinok/VS_ModsUpdater_v2/releases/latest)
+
+**Note for macOS users:** The macOS version is provided "as is." It is built via GitHub Actions and has not been tested on a physical Mac. Due to its size, it is only available from GitHub and not ModDB.
 
 
 **Wiki Table of Contents:**
@@ -37,4 +39,4 @@ This tool is designed to make managing your mods for the game Vintage Story a br
     简体中文
 
 
-(**Last Updated:** 2025-10-13)
+(**Last Updated:** 2025-10-14)
