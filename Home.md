@@ -39,4 +39,4 @@ This tool is designed to make managing your mods for the game Vintage Story a br
     简体中文
 
 
-(**Last Updated:** 2026-01-31)
+(**Last Updated:** 2026-07-04)
